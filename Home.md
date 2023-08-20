@@ -28,6 +28,7 @@ Furthermore the original connector with screw terminals are in the middle.
 This heater in the picture here _above_ is still factory-original without the added PCB's to make it smart.
 
 In the picture below the added PCB's can be seen in the red circle:
+![IMG_20230625_161244_989](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/9b090927-9983-4568-9866-fc4ae9364540)
 
 
 
