@@ -19,6 +19,6 @@ The software is still under development, but includes a LAMP-server (SQL, Apache
 
 ![IMG_20230213_151404_517](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/806a7252-1bda-49a1-b28f-d3c8da3064cf)
 
-
-
+In the picture a standard accumulator that is opened for showing how it works: Inside are a number of special bricks, that are heated and that keep the heat for a very long time. The heating is simply by resistors (here 3 rows of resistors). On the side the fan is visible: It blows air through the accumulator in case the room it is in needs heating.
+This heater is still without the added PCB's to make it smart.
 
