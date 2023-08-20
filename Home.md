@@ -25,5 +25,9 @@ Inside are a number of special bricks, that are heated and that keep the heat fo
 On the side below the blower is visible: It blows air through the accumulator in case the room it is in needs heating.
 Furthermore the original connector with screw terminals are in the middle.
 
-This heater in the picture here above is still factory-original without the added PCB's to make it smart.
+This heater in the picture here _above_ is still factory-original without the added PCB's to make it smart.
+
+In the picture below the added PCB's can be seen in the red circle:
+![IMG_20230625_161244_989](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/ce904a16-524d-4d1d-a027-dcb7cc136b2e)
+
 
