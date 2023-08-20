@@ -1,4 +1,6 @@
 Welcome to the HeatBattery wiki!
+![closed accumulator](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/776735fd-ec1f-4382-8f69-c9bcd337cd1b)
+
 The project is to built the cheapest smart electrical heat battery, by converting existing electrical accumulators.
 Electrical accumulators have been sold for many years already, and were implemented to charge at night at cheap electrical rates, and to use the heating during the day when electricity was expensive. It used to be so that there were two rates: The daytime rate (expensive), and the nighttime rate (cheap).
 
