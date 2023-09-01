@@ -10,13 +10,14 @@ Nowdays electrical rates vary by the hour (sometimes even going negative), depen
 
 With this project one can choose every time when the accumulator needs to charge: e.g during night that there is plenty of wind energy! During days in the weekend with plenty of sun,...
 
-The other thing it allows to do, is to use the exessive solar energy one has by their own PV-cells, and store only that in the accumulator.
+The other thing it allows to do, is to use the exessive solar energy one has, by their own PV-cells, and store only that in the accumulator.
 It means that when you have plenty of electricity left while you are at work the accumulator charges, and when you are at home in the evening, you use your own generated energy to heat when the sun is gone...
 
 The project is intended to modify in a safe, smart and cheap way, for the benefit of all (inluding people that do not use it).
 either you have the accumulators already in your house, or you can buy them very cheap.
 
-The electronics in this project include a custom build PCB, and a Raspberry Pi.
+The electronics in this project include a custom build PCB, and a Raspberry Pi. Roughly a budget under 200 €/$.
+Typically the accumulators can be found cheap or for free on second hand websites.
 
 The software is still under development, but includes a LAMP-server (SQL, Apache or Lighttp, SQL or MariaDB, and PHP), all under the Raspbian OS. So the control and monitoring can be done by any webbrowser: On your aplle or Android phone, Windows PC or any Linux computer.
 
