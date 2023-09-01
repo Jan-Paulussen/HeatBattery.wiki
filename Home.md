@@ -1,7 +1,7 @@
 Welcome to the HeatBattery wiki!
 ![closed accumulator](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/776735fd-ec1f-4382-8f69-c9bcd337cd1b)
 
-The project is to built the cheapest smart electrical heat battery, by converting existing electrical accumulators.
+The project is to built the cheapest smart electrical heat battery, by converting existing electrical accumulators like the one in the picture above.
 
 Electrical accumulators have been sold for many years already, and were implemented to charge at night at cheap electrical rates, and to use the heating during the day when electricity was expensive. It used to be so that there were two rates: The daytime rate (expensive), and the nighttime rate (cheap).
 
@@ -18,7 +18,7 @@ either you have the accumulators already in your house, or you can buy them very
 
 The electronics in this project include a custom build PCB, and a Raspberry Pi.
 
-The software is still under development, but includes a LAMP-server (SQL, Apache or Lighttp, SQL or MariaDB, and PHP), all under the Raspbian OS.
+The software is still under development, but includes a LAMP-server (SQL, Apache or Lighttp, SQL or MariaDB, and PHP), all under the Raspbian OS. So the control and monitoring can be done by any webbrowser: On your aplle or Android phone, Windows PC or any Linux computer.
 
 ![IMG_20230213_151404_517](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/806a7252-1bda-49a1-b28f-d3c8da3064cf)
 
