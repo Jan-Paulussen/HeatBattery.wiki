@@ -19,7 +19,7 @@ either you have the accumulators already in your house, or you can buy them very
 The electronics in this project include a custom build PCB, and a Raspberry Pi. Roughly a budget under 200 €/$.
 Typically the accumulators can be found cheap or for free on second hand websites.
 
-The software is working in Beta,and still under development, but includes a LAMP-server (SQL, Apache or Lighttp, SQL or MariaDB, and PHP), all under the Raspbian OS. So the control and monitoring can be done by any webbrowser: On your aplle or Android phone, Windows PC or any Linux computer.
+The software is working already in test in Beta, and still under development, but includes a LAMP-server (SQL, Apache or Lighttp, SQL or MariaDB, and PHP), all under the Raspbian OS. So the control and monitoring can be done by any webbrowser: On your aplle or Android phone, Windows PC or any Linux computer.
 
 ![IMG_20230213_151404_517](https://github.com/Jan-Paulussen/HeatBattery/assets/142725252/806a7252-1bda-49a1-b28f-d3c8da3064cf)
 
